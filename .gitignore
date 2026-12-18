@@ -1,0 +1,24 @@
+# PlatformIO / build output
+.pio/
+build/
+out/
+simulator/build/
+*.o
+*.bin
+*.elf
+*.map
+
+# Editor
+.vscode/
+.idea/
+
+# Keys and secrets (never commit)
+*.key
+*.pem
+*.jks
+*.keystore
+*.pass
+.env
+.env.*
+secrets.h
+**/secrets*.h
